@@ -1,0 +1,97 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:jgm:pandoc:*:*:*:*:*:*:*:*",
+      "reason": "github jgm/pandoc"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:pandoc-bin:pandoc-bin:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {},
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/pandoc-bin@3.6.4-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "2207bb25736321e7366271344c8a34d4ec300707040b38a74d0cff2f924de100",
+  "metadata_format": 2,
+  "package_dir": "pandoc-bin",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/pandoc-bin.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "pandoc-3.6.4-linux-amd64.tar.gz",
+        "gost12": "45a7f1771ecff4782852cc498f4d8470cb46869cfbbe5020cbff03893ce7ab4f",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "pandoc-3.6.4-linux-amd64.tar.gz",
+        "remote_url": "https://github.com/jgm/pandoc/releases/download/3.6.4/pandoc-3.6.4-linux-amd64.tar.gz",
+        "sha256": "5def6e1ff535e397becce292ee97767a947306150b9fb1488003b67ac3417c5e",
+        "size": 32917495,
+        "token": "https://github.com/jgm/pandoc/releases/download/3.6.4/pandoc-3.6.4-linux-amd64.tar.gz",
+        "wanted": "pandoc-3.6.4-linux-amd64.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.6.4-1",
+    "gost12": "2f0d1c24df185835fd2820a9a45e59ab4d7de2496da339478e2b9b36ae778f31",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "pandoc-bin",
+    "preprocessed_sha256": "3cd69fb969ef1854dce08b96e15df289527d0a59353fdca6268d37589f1ae6fa",
+    "release": "1",
+    "sha256": "31645c5df7a2dc0e06e01798ac9ced976852e167b42b95a27b2f0a13cc62eed8",
+    "summary": "A utility for converting documents between various formats",
+    "url": "https://github.com/jgm/pandoc",
+    "version": "3.6.4"
+  },
+  "upstream_hints": {
+    "github": [
+      "jgm/pandoc"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

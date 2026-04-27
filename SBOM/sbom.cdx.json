@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/jgm/pandoc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "pandoc-bin",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "pandoc-bin"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.6.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "31645c5df7a2dc0e06e01798ac9ced976852e167b42b95a27b2f0a13cc62eed8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2207bb25736321e7366271344c8a34d4ec300707040b38a74d0cff2f924de100"
+        }
+      ],
+      "purl": "pkg:rpm/pandoc-bin@3.6.4-1",
+      "type": "library",
+      "version": "3.6.4-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5def6e1ff535e397becce292ee97767a947306150b9fb1488003b67ac3417c5e"
+        }
+      ],
+      "name": "pandoc-3.6.4-linux-amd64.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/jgm/pandoc/releases/download/3.6.4/pandoc-3.6.4-linux-amd64.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "pandoc-3.6.4-linux-amd64.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/jgm/pandoc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "pandoc-bin",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "pandoc-bin"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.6.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "31645c5df7a2dc0e06e01798ac9ced976852e167b42b95a27b2f0a13cc62eed8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2207bb25736321e7366271344c8a34d4ec300707040b38a74d0cff2f924de100"
+        }
+      ],
+      "purl": "pkg:rpm/pandoc-bin@3.6.4-1",
+      "type": "library",
+      "version": "3.6.4-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

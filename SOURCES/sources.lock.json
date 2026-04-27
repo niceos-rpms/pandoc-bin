@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "pandoc-3.6.4-linux-amd64.tar.gz",
+      "gost12": "45a7f1771ecff4782852cc498f4d8470cb46869cfbbe5020cbff03893ce7ab4f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "pandoc-3.6.4-linux-amd64.tar.gz",
+      "remote_url": "https://github.com/jgm/pandoc/releases/download/3.6.4/pandoc-3.6.4-linux-amd64.tar.gz",
+      "sha256": "5def6e1ff535e397becce292ee97767a947306150b9fb1488003b67ac3417c5e",
+      "size": 32917495,
+      "token": "https://github.com/jgm/pandoc/releases/download/3.6.4/pandoc-3.6.4-linux-amd64.tar.gz",
+      "wanted": "pandoc-3.6.4-linux-amd64.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "pandoc-bin",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.6.4-1",
+    "name": "pandoc-bin",
+    "release": "1",
+    "version": "3.6.4"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "pandoc-bin.spec",
+    "gost12": "2f0d1c24df185835fd2820a9a45e59ab4d7de2496da339478e2b9b36ae778f31",
+    "preprocessed_sha256": "3cd69fb969ef1854dce08b96e15df289527d0a59353fdca6268d37589f1ae6fa",
+    "sha256": "31645c5df7a2dc0e06e01798ac9ced976852e167b42b95a27b2f0a13cc62eed8"
+  }
+}
